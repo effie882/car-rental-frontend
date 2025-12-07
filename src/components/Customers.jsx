@@ -1,5 +1,5 @@
 import useFetch from "../hooks/useFetch";
-import CustomerForm from "./customerForm";
+import customerForm from "./customerForm";
 
 export default function Customers() {
   const [customers, refresh] = useFetch("/customers");
